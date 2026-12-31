@@ -1,0 +1,6 @@
+{
+  "name": "Siara Store",
+  "description": "Timeless contemporary clothing for Women, Men, and Kids crafted in handwoven linen, silk, and organic cotton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

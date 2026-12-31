@@ -1,0 +1,455 @@
+[
+  {
+    "id": "sr-001",
+    "slug": "meher-chanderi-kurta-set",
+    "name": "Meher Chanderi Kurta Set",
+    "category": "Women",
+    "price": 4850,
+    "compareAtPrice": 5600,
+    "shortDescription": "Ivory Chanderi silk-cotton kurta with delicate muted gold zari border and organza dupatta.",
+    "description": "Tailored from lightweight Chanderi silk-cotton woven in Madhya Pradesh, the Meher Kurta Set drapes softly through the shoulder and finishes with hand-done antique zari trim along the placket and hem. Paired with straight-cut mulmul-lined trousers and a sheer organza dupatta for effortless festive grace.",
+    "fabric": "Chanderi silk-cotton blend with cotton mulmul lining",
+    "care": "Dry clean only. Steam lightly on reverse and store in a muslin bag.",
+    "fit": "Relaxed straight fit. Model is 5'7\" and wears size S.",
+    "origin": "Handwoven in Chanderi, tailored in Jaipur",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Warm Ivory", "hex": "#F1ECE1" },
+      { "name": "Antique Sand", "hex": "#D5C7AD" },
+      { "name": "Deep Charcoal", "hex": "#2F2E2A" }
+    ],
+    "featured": true,
+    "newArrival": false,
+    "inStock": true,
+    "addedAt": "2026-10-12",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_women_chanderi_1798706510861.jpg",
+        "alt": "Meher Chanderi Kurta Set in Warm Ivory",
+        "focus": "50% 18%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "kurta-set",
+        "swatchHex": "#F1ECE1",
+        "alt": "Meher Chanderi Kurta Set silhouette sketch",
+        "caption": "Flat-lay silhouette · Straight cut & organza drape"
+      },
+      {
+        "kind": "illustration",
+        "artType": "kurta-set",
+        "swatchHex": "#D5C7AD",
+        "alt": "Meher Chanderi Kurta Set in Antique Sand weave study",
+        "caption": "Weave study · Antique Sand colourway"
+      }
+    ]
+  },
+  {
+    "id": "sr-002",
+    "slug": "ira-handwoven-linen-saree",
+    "name": "Ira Handwoven Linen Saree",
+    "category": "Women",
+    "price": 5400,
+    "shortDescription": "Champagne-beige pure linen saree finished with a fine antique gold selvedge border.",
+    "description": "Woven from long-staple European flax linen on traditional pit looms, the Ira Saree softens gracefully with every wear. Its understated champagne hue and whisper-thin zari selvedge transition seamlessly from sunlit morning gatherings to evening dinners.",
+    "fabric": "100% pure 80-count handloom linen with metallic zari border",
+    "care": "Dry clean recommended, or gentle cold hand wash separately.",
+    "fit": "5.5m drape with 0.9m unstitched ivory blouse piece.",
+    "origin": "Loom-woven in Bhagalpur",
+    "sizes": ["Free Size"],
+    "colors": [
+      { "name": "Champagne Beige", "hex": "#DDD0B8" },
+      { "name": "Ivory Pearl", "hex": "#F4F0E7" },
+      { "name": "Stone Taupe", "hex": "#A69B8A" }
+    ],
+    "featured": true,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-08",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_women_saree_1798706509716.jpg",
+        "alt": "Ira Handwoven Linen Saree in Champagne Beige",
+        "focus": "50% 15%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "saree",
+        "swatchHex": "#DDD0B8",
+        "alt": "Ira Linen Saree drape study",
+        "caption": "Drape & border proportion · 5.5m saree with blouse piece"
+      }
+    ]
+  },
+  {
+    "id": "sr-003",
+    "slug": "aanya-organza-dupatta-set",
+    "name": "Aanya Silk-Linen Suit Set",
+    "category": "Women",
+    "price": 6200,
+    "shortDescription": "Courtyard-inspired three-piece ivory silk-linen kurta, wide palazzos, and gold-edged dupatta.",
+    "description": "Designed around quiet architectural poise, the Aanya set pairs an elongated ivory silk-linen kurta with fluid wide-leg trousers and a statement woven gold-border dupatta. Breathable enough for warm afternoons and structured enough for intimate celebrations.",
+    "fabric": "Silk-linen slub with soft cotton lining",
+    "care": "Dry clean only. Iron on low silk setting with a pressing cloth.",
+    "fit": "Easy relaxed fit with ankle-skimming wide trousers.",
+    "origin": "Handcrafted in New Delhi atelier",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Ivory & Gold", "hex": "#EFE9DC" },
+      { "name": "Muted Sage", "hex": "#B7BDAF" }
+    ],
+    "featured": false,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-18",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_hero_banner_1798706510698.jpg",
+        "alt": "Aanya Silk-Linen Suit Set in courtyard sunlight",
+        "focus": "72% 28%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "dupatta-set",
+        "swatchHex": "#EFE9DC",
+        "alt": "Aanya Silk-Linen Suit Set silhouette",
+        "caption": "Three-piece silhouette · Kurta, palazzo & zari dupatta"
+      }
+    ]
+  },
+  {
+    "id": "sr-004",
+    "slug": "noor-silk-cotton-coord",
+    "name": "Noor Silk-Cotton Co-Ord",
+    "category": "Women",
+    "price": 3250,
+    "shortDescription": "Minimalist mandarin-collar tunic and tapered trousers in brushed silk-cotton.",
+    "description": "An everyday silhouette refined with mother-of-pearl buttons, side vents, and deep tailored pockets. Wear the Noor Co-Ord together for polished ease or style the tunic over denim and linen skirts through the week.",
+    "fabric": "65% organic cotton, 35% tussar silk",
+    "care": "Gentle cold machine wash or dry clean. Dry in shade.",
+    "fit": "Tailored relaxed fit. True to size.",
+    "origin": "Crafted in Ahmedabad",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Almond Oat", "hex": "#DFD4C0" },
+      { "name": "Espresso Charcoal", "hex": "#2E2B26" },
+      { "name": "Warm Olive", "hex": "#827E66" }
+    ],
+    "featured": false,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-20",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "coord",
+        "swatchHex": "#DFD4C0",
+        "alt": "Noor Silk-Cotton Co-Ord in Almond Oat",
+        "caption": "Atelier plate · Tunic & tapered trousers"
+      },
+      {
+        "kind": "illustration",
+        "artType": "coord",
+        "swatchHex": "#2E2B26",
+        "alt": "Noor Silk-Cotton Co-Ord in Espresso Charcoal",
+        "caption": "Colour study · Espresso Charcoal"
+      }
+    ]
+  },
+  {
+    "id": "sr-005",
+    "slug": "aarav-raw-silk-nehru-jacket",
+    "name": "Aarav Raw Silk Nehru Jacket",
+    "category": "Men",
+    "price": 4600,
+    "compareAtPrice": 5200,
+    "shortDescription": "Structured charcoal-slate handloom raw silk bandhgala jacket with horn buttons.",
+    "description": "Cut with sharp natural shoulders and a crisp mandarin collar, the Aarav Nehru Jacket brings quiet texture to both kurtas and open-collar linen shirts. Finished with breathable cotton-viscose lining and welt chest pocket.",
+    "fabric": "Handloom raw silk exterior, breathable cotton lining",
+    "care": "Dry clean only. Hang on a contoured wooden hanger.",
+    "fit": "Tailored fit. Take your usual chest size.",
+    "origin": "Handwoven in Varanasi, tailored in New Delhi",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Charcoal Slate", "hex": "#44484B" },
+      { "name": "Warm Sand", "hex": "#CFC2AC" },
+      { "name": "Deep Ivory", "hex": "#EFE9DD" }
+    ],
+    "featured": true,
+    "newArrival": false,
+    "inStock": true,
+    "addedAt": "2026-10-05",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_men_bandhgala_1798706510502.jpg",
+        "alt": "Aarav Raw Silk Nehru Jacket in Charcoal Slate",
+        "focus": "50% 15%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "nehru-jacket",
+        "swatchHex": "#44484B",
+        "alt": "Aarav Nehru Jacket tailoring plate",
+        "caption": "Tailoring detail · Mandarin collar & welt pockets"
+      }
+    ]
+  },
+  {
+    "id": "sr-006",
+    "slug": "dev-organic-linen-shirt",
+    "name": "Dev Organic Linen Shirt",
+    "category": "Men",
+    "price": 2450,
+    "shortDescription": "Breathable oatmeal-sand band-collar shirt cut from enzyme-washed organic linen.",
+    "description": "Designed for warm climates and unhurried days, the Dev Shirt is woven from medium-weight organic flax that breathes effortlessly and develops a relaxed patina over time. Features real shell buttons and a curved gusseted hem.",
+    "fabric": "100% organic enzyme-washed European linen",
+    "care": "Machine wash cold on gentle cycle. Line dry in shade.",
+    "fit": "Modern regular fit. Model wears size M.",
+    "origin": "Tailored in Bengaluru",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Oatmeal Sand", "hex": "#D8CEBC" },
+      { "name": "Chalk Ivory", "hex": "#F4F1EB" },
+      { "name": "Graphite", "hex": "#3C3B38" }
+    ],
+    "featured": true,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-12",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_men_linen_shirt_1798706511798.jpg",
+        "alt": "Dev Organic Linen Shirt in Oatmeal Sand",
+        "focus": "50% 15%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "linen-shirt",
+        "swatchHex": "#D8CEBC",
+        "alt": "Dev Organic Linen Shirt atelier sketch",
+        "caption": "Construction note · Band collar & shell placket"
+      }
+    ]
+  },
+  {
+    "id": "sr-007",
+    "slug": "kabir-tapered-linen-trousers",
+    "name": "Kabir Tapered Linen Trousers",
+    "category": "Men",
+    "price": 2850,
+    "shortDescription": "Single-pleat tailored trousers with side adjusters in crisp off-white linen.",
+    "description": "Balancing sharp menswear tailoring with easy comfort, Kabir features subtle front pleats, brass side-tab adjusters for a belt-free waist, and a clean tapered ankle. Pairs seamlessly with both Nehru jackets and relaxed shirts.",
+    "fabric": "100% heavy-weight 190 GSM flax linen",
+    "care": "Cold gentle wash or dry clean. Warm steam while slightly damp.",
+    "fit": "Mid-rise tapered fit with adjustable waist tabs.",
+    "origin": "Tailored in Mumbai",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Off-White", "hex": "#F2EDE3" },
+      { "name": "Charcoal Bark", "hex": "#37342F" },
+      { "name": "Khaki Clay", "hex": "#BDB09A" }
+    ],
+    "featured": false,
+    "newArrival": false,
+    "inStock": true,
+    "addedAt": "2026-09-28",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "trousers",
+        "swatchHex": "#F2EDE3",
+        "alt": "Kabir Tapered Linen Trousers in Off-White",
+        "caption": "Atelier plate · Single pleat & side adjusters"
+      },
+      {
+        "kind": "illustration",
+        "artType": "trousers",
+        "swatchHex": "#37342F",
+        "alt": "Kabir Tapered Linen Trousers in Charcoal Bark",
+        "caption": "Colour study · Charcoal Bark"
+      }
+    ]
+  },
+  {
+    "id": "sr-008",
+    "slug": "rohan-handloom-cotton-kurta",
+    "name": "Rohan Handloom Cotton Kurta",
+    "category": "Men",
+    "price": 2290,
+    "shortDescription": "Minimal ivory handloom cotton kurta with concealed placket and subtle pintuck yoke.",
+    "description": "An understated wardrobe cornerstone woven by master weavers in small seasonal batches. Subtle vertical pintucks frame the concealed button placket, giving clean structure for festive mornings or everyday wear.",
+    "fabric": "100% handloom khadi cotton",
+    "care": "Hand wash cold separately. Mild detergent recommended.",
+    "fit": "Straight relaxed fit hitting mid-thigh.",
+    "origin": "Handwoven in West Bengal",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Natural Ivory", "hex": "#F5F1E7" },
+      { "name": "Slate Charcoal", "hex": "#3F4140" },
+      { "name": "Antique Ochre", "hex": "#B59A67" }
+    ],
+    "featured": false,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-15",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "men-kurta",
+        "swatchHex": "#F5F1E7",
+        "alt": "Rohan Handloom Cotton Kurta in Natural Ivory",
+        "caption": "Atelier plate · Concealed placket & pintuck detail"
+      },
+      {
+        "kind": "illustration",
+        "artType": "men-kurta",
+        "swatchHex": "#B59A67",
+        "alt": "Rohan Handloom Cotton Kurta in Antique Ochre",
+        "caption": "Colour study · Antique Ochre"
+      }
+    ]
+  },
+  {
+    "id": "sr-009",
+    "slug": "reyaansh-festive-kurta-pajama",
+    "name": "Reyaansh Festive Kurta Set",
+    "category": "Kids",
+    "price": 1950,
+    "shortDescription": "Soft ivory cotton-silk kurta with delicate muted gold embroidery and elastic pajama.",
+    "description": "Designed so children can move, play, and celebrate comfortably, the Reyaansh Set uses ultra-soft pre-washed cotton-silk lined in breathable mulmul. Subtle antique gold motifs adorn the yoke and cuffs without stiff scratchy seams.",
+    "fabric": "Soft cotton-silk blend with 100% cotton lining",
+    "care": "Gentle cold hand wash. Steam lightly inside out.",
+    "fit": "Comfort relaxed fit with soft elasticated waistband.",
+    "origin": "Made with love in Jaipur",
+    "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "colors": [
+      { "name": "Ivory & Gold", "hex": "#F1EBE0" },
+      { "name": "Warm Sand", "hex": "#D8C8AE" }
+    ],
+    "featured": true,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-10",
+    "images": [
+      {
+        "kind": "photo",
+        "src": "src/assets/images/siara_kids_festive_1798706512345.jpg",
+        "alt": "Reyaansh Festive Kurta Set in Ivory and Gold",
+        "focus": "50% 25%"
+      },
+      {
+        "kind": "illustration",
+        "artType": "kids-kurta",
+        "swatchHex": "#F1EBE0",
+        "alt": "Reyaansh Festive Kurta Set atelier plate",
+        "caption": "Garment study · Soft yoke embroidery & elasticated waist"
+      }
+    ]
+  },
+  {
+    "id": "sr-010",
+    "slug": "tara-block-print-frock",
+    "name": "Tara Block-Print Dress",
+    "category": "Kids",
+    "price": 1650,
+    "shortDescription": "Airy organic mulmul gathered dress with delicate hand-block botanical gold motifs.",
+    "description": "A twirl-friendly dress crafted from feather-light double-layered organic mulmul cotton. Features wooden back buttons, gentle flutter sleeves, and hand-stamped muted gold botanical prints using skin-safe azo-free dyes.",
+    "fabric": "100% organic cotton mulmul, azo-free natural dyes",
+    "care": "Gentle cold wash with mild baby-safe detergent.",
+    "fit": "Easy A-line gathered silhouette.",
+    "origin": "Hand block-printed in Sanganer, Jaipur",
+    "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+    "colors": [
+      { "name": "Cream Botanical", "hex": "#F4EFE4" },
+      { "name": "Rose Sand", "hex": "#DEC7BA" }
+    ],
+    "featured": false,
+    "newArrival": true,
+    "inStock": true,
+    "addedAt": "2026-12-22",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "frock",
+        "swatchHex": "#F4EFE4",
+        "alt": "Tara Block-Print Dress in Cream Botanical",
+        "caption": "Atelier plate · Gathered waist & wooden buttons"
+      },
+      {
+        "kind": "illustration",
+        "artType": "frock",
+        "swatchHex": "#DEC7BA",
+        "alt": "Tara Block-Print Dress in Rose Sand",
+        "caption": "Colour study · Rose Sand"
+      }
+    ]
+  },
+  {
+    "id": "sr-011",
+    "slug": "vihaan-linen-nehru-vest",
+    "name": "Vihaan Linen Nehru Vest",
+    "category": "Kids",
+    "price": 1490,
+    "shortDescription": "Tailored junior bandhgala waistcoat in breathable charcoal-taupe flax linen.",
+    "description": "Layer over a crisp white kurta or cotton shirt for family weddings and festive evenings. Thoughtfully cut with room to move, soft satin-cotton lining, and tiny coconut buttons.",
+    "fabric": "Linen-cotton weave with breathable cotton lining",
+    "care": "Dry clean or gentle cold hand wash.",
+    "fit": "Classic tailored vest fit.",
+    "origin": "Crafted in New Delhi",
+    "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "colors": [
+      { "name": "Charcoal Taupe", "hex": "#4E4B45" },
+      { "name": "Oatmeal", "hex": "#D7CCBA" }
+    ],
+    "featured": true,
+    "newArrival": false,
+    "inStock": true,
+    "addedAt": "2026-10-19",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "kids-vest",
+        "swatchHex": "#4E4B45",
+        "alt": "Vihaan Linen Nehru Vest in Charcoal Taupe",
+        "caption": "Atelier plate · Soft mandarin collar & pocket square"
+      }
+    ]
+  },
+  {
+    "id": "sr-012",
+    "slug": "mira-muslin-lehenga-set",
+    "name": "Mira Muslin Lehenga Set",
+    "category": "Kids",
+    "price": 2350,
+    "compareAtPrice": 2750,
+    "shortDescription": "Lightweight ivory-gold festive lehenga choli and soft net dupatta crafted for comfort.",
+    "description": "A fuss-free festive ensemble designed for little ones to dance in all evening. Crafted in breathable cotton-muslin with fine gota edging, soft cotton waist tie, and a featherlight scalloped dupatta.",
+    "fabric": "Soft silk-muslin outer with pure cotton inner lining",
+    "care": "Dry clean recommended. Air dry in shade.",
+    "fit": "Comfortable flared skirt with drawstring and elastic waist.",
+    "origin": "Handcrafted in Jaipur",
+    "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-12Y"],
+    "colors": [
+      { "name": "Ivory Gold", "hex": "#EDE4CE" },
+      { "name": "Blush Pearl", "hex": "#E4D3CB" }
+    ],
+    "featured": false,
+    "newArrival": false,
+    "inStock": true,
+    "addedAt": "2026-10-28",
+    "images": [
+      {
+        "kind": "illustration",
+        "artType": "lehenga",
+        "swatchHex": "#EDE4CE",
+        "alt": "Mira Muslin Lehenga Set in Ivory Gold",
+        "caption": "Atelier plate · Gota-trimmed skirt, blouse & dupatta"
+      }
+    ]
+  }
+]
